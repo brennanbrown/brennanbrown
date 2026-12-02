@@ -131,7 +131,7 @@ A selection of other technical write-ups from [brennan.day](https://brennan.day)
 <!--START_SECTION:waka-->
 
 ```txt
-From: 18 August 2017 - To: 01 December 2026
+From: 18 August 2017 - To: 02 December 2026
 
 Total Time: 1,616 hrs 45 mins
 
