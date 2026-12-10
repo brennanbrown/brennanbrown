@@ -131,12 +131,12 @@ A selection of other technical write-ups from [brennan.day](https://brennan.day)
 <!--START_SECTION:waka-->
 
 ```txt
-From: 18 August 2017 - To: 09 December 2026
+From: 18 August 2017 - To: 10 December 2026
 
-Total Time: 1,642 hrs 3 mins
+Total Time: 1,643 hrs 14 mins
 
-Markdown                   886 hrs 45 mins       █████████████▓░░░░░░░░░░░   54.00 %
-HTML                       163 hrs 38 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.97 %
+Markdown                   887 hrs 56 mins       █████████████▓░░░░░░░░░░░   54.04 %
+HTML                       163 hrs 38 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.96 %
 JavaScript                 139 hrs 26 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.49 %
 CSS                        84 hrs 56 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.17 %
 Python                     66 hrs 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 %
