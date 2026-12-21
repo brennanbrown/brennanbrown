@@ -133,16 +133,16 @@ A selection of other technical write-ups from [brennan.day](https://brennan.day)
 <!--START_SECTION:waka-->
 
 ```txt
-From: 18 August 2017 - To: 19 December 2026
+From: 18 August 2017 - To: 20 December 2026
 
-Total Time: 1,675 hrs 43 mins
+Total Time: 1,683 hrs 12 mins
 
-Markdown                   911 hrs 21 mins       █████████████▓░░░░░░░░░░░   54.39 %
-HTML                       164 hrs 25 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.81 %
-JavaScript                 141 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 %
-CSS                        85 hrs 6 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.08 %
-Python                     66 hrs 44 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 %
-YAML                       50 hrs 3 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.99 %
+Markdown                   916 hrs 55 mins       █████████████▓░░░░░░░░░░░   54.48 %
+HTML                       164 hrs 25 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.77 %
+JavaScript                 141 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 %
+CSS                        85 hrs 6 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.06 %
+Python                     66 hrs 44 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 %
+YAML                       50 hrs 3 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.97 %
 ```
 
 <!--END_SECTION:waka-->
